@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #333;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header */
+    header {
+      background: #222;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    /* Navigation bar using Flexbox */
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #444;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    nav li {
+      margin: 0.5rem 1rem;
+    }
+    nav a {
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Main Layout with Grid */
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    /* Sidebar */
+    aside {
+      background: #ddd;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    /* Content area */
+    main {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    /* Example: Flexbox for cards */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: #eee;
+      padding: 1rem;
+      border-radius: 8px;
+      flex: 1 1 calc(33.333% - 1rem);
+      min-width: 200px;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 1rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1024px) {
+      .container {
+        grid-template-columns: 1fr 2fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+      .container {
+        grid-template-columns: 1fr;
+      }
+      aside {
+        order: 2;
+      }
+      main {
+        order: 1;
+      }
+      .card {
+        flex: 1 1 100%;
+      }
+    }
